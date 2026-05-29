@@ -7,6 +7,7 @@ import LoginPage from './pages/LoginPage'
 import MoviesPage from './pages/MoviesPage'
 import TeamPage from './pages/TeamPage'
 import TeamMemberPage from './pages/TeamMemberPage'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
   return (
@@ -20,7 +21,7 @@ function App() {
         <Route path="/movies" element={<MoviesPage />} />
         <Route path="/team" element={<TeamPage />} />
         <Route path="/team/:name" element={<TeamMemberPage />} />
-        {/* TODO: add a wildcard route that handles unknown paths */}
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </>
   )
